@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hasil & Highlight - BOLANEZIA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="main-header" id="mainHeader">
+        <nav class="main-nav">
+            <div class="container">
+                <div class="nav-content">
+                    <a href="index.html" class="logo">
+                        <div class="logo-icon">⚽</div>
+                        <div class="logo-text">
+                            <span class="logo-name">BOLANEZIA</span>
+                            <span class="logo-tagline">Portal Sepak Bola #1</span>
+                        </div>
+                    </a>
+                    <ul class="nav-menu" id="navMenu">
+                        <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Beranda</a></li>
+                        <li><a href="jadwal.html" class="nav-link active"><i class="fas fa-futbol"></i> Hasil & Highlight</a></li>
+                        <li><a href="transfer.html" class="nav-link"><i class="fas fa-exchange-alt"></i> Bursa Transfer</a></li>
+                    </ul>
+                    <div class="nav-actions">
+                        <button class="hamburger" id="hamburger" aria-label="Menu">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="page-hero">
+        <div class="page-hero-overlay"></div>
+        <div class="container">
+            <div class="page-hero-content">
+                <div class="breadcrumb">
+                    <a href="index.html">Beranda</a>
+                    <span>/</span>
+                    <span>Hasil & Highlight</span>
+                </div>
+                <h1><i class="fas fa-futbol"></i> Hasil & <span class="highlight">Highlight</span></h1>
+                <p>Skor akhir pertandingan dan cuplikan gol terbaik dari liga-liga dunia</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section jadwal-section" id="jadwal">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">📊 Hasil Pertandingan</div>
+                <h2 class="section-title">Skor Tahun <span class="highlight">2024-2025</span></h2>
+                <p class="section-desc">Filter berdasarkan liga untuk menemukan hasil pertandingan</p>
+            </div>
+
+            <div class="filters-bar" id="jadwalFilters">
+                <div class="filter-group">
+                    <label for="filterLiga"><i class="fas fa-trophy"></i> Liga</label>
+                    <select id="filterLiga">
+                        <option value="semua">Semua Liga</option>
+                        <option value="Premier League">Premier League</option>
+                        <option value="La Liga">La Liga</option>
+                        <option value="Serie A">Serie A</option>
+                        <option value="BRI Liga 1">BRI Liga 1</option>
+                        <option value="Liga Champions">Liga Champions</option>
+                    </select>
+                </div>
+                <button class="btn btn-primary filter-reset" id="resetFilters">
+                    <i class="fas fa-redo"></i> Reset
+                </button>
+            </div>
+
+            <div class="jadwal-list" id="jadwalList"></div>
+            <div class="no-results" id="noResultsJadwal" style="display:none;">
+                <i class="fas fa-search"></i>
+                <p>Tidak ada hasil pertandingan yang sesuai filter.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section highlight-section" id="highlights">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">🎬 Video Highlight</div>
+                <h2 class="section-title">Cuplikan <span class="highlight">Gol Terbaik</span></h2>
+                <p class="section-desc">Klik untuk menonton highlight langsung di website ini</p>
+            </div>
+            <div class="highlight-grid" id="highlightGrid"></div>
+        </div>
+    </section>
+
+    <!-- VIDEO MODAL - Putar di dalam website -->
+    <div class="video-modal" id="videoModal">
+        <div class="video-modal-backdrop" id="modalBackdrop"></div>
+        <div class="video-modal-content">
+            <button class="modal-close" id="modalClose"><i class="fas fa-times"></i></button>
+            <div class="video-wrapper" id="videoWrapper">
+                <!-- iframe YouTube akan di-inject di sini oleh JavaScript -->
+            </div>
+            <div class="video-info">
+                <h3 id="videoModalTitle">Judul Video</h3>
+                <p id="videoModalDesc">Deskripsi video</p>
+                <a href="#" id="videoYoutubeLink" class="video-yt-link" target="_blank" rel="noopener">
+                    <i class="fab fa-youtube"></i> Tonton di YouTube
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="main-footer" id="mainFooter">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-about">
+                    <a href="index.html" class="footer-logo">
+                        <div class="logo-icon">⚽</div>
+                        <span>BOLANEZIA</span>
+                    </a>
+                    <p>BOLANEZIA adalah portal sepak bola terlengkap di Indonesia. Menyajikan hasil pertandingan, highlight gol, berita transfer, dan segala informasi sepak bola dari seluruh dunia.</p>
+                    <div class="footer-social">
+                        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Halaman</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html"><i class="fas fa-chevron-right"></i> Beranda</a></li>
+                        <li><a href="jadwal.html"><i class="fas fa-chevron-right"></i> Hasil Pertandingan</a></li>
+                        <li><a href="jadwal.html#highlights"><i class="fas fa-chevron-right"></i> Video Highlight</a></li>
+                        <li><a href="transfer.html"><i class="fas fa-chevron-right"></i> Bursa Transfer</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 BOLANEZIA. Seluruh hak cipta dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="scroll-top" id="scrollTop" aria-label="Kembali ke atas">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

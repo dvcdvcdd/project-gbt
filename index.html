@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOLANEZIA - Portal Sepak Bola Terlengkap di Indonesia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="main-header" id="mainHeader">
+        <nav class="main-nav">
+            <div class="container">
+                <div class="nav-content">
+                    <a href="index.html" class="logo">
+                        <div class="logo-icon">⚽</div>
+                        <div class="logo-text">
+                            <span class="logo-name">BOLANEZIA</span>
+                            <span class="logo-tagline">Portal Sepak Bola #1</span>
+                        </div>
+                    </a>
+                    <ul class="nav-menu" id="navMenu">
+                        <li><a href="index.html" class="nav-link active"><i class="fas fa-home"></i> Beranda</a></li>
+                        <li><a href="jadwal.html" class="nav-link"><i class="fas fa-futbol"></i> Hasil & Highlight</a></li>
+                        <li><a href="transfer.html" class="nav-link"><i class="fas fa-exchange-alt"></i> Bursa Transfer</a></li>
+                    </ul>
+                    <div class="nav-actions">
+                        <button class="hamburger" id="hamburger" aria-label="Menu">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero" id="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">🏆 Portal Sepak Bola Terlengkap</div>
+                <h1 class="hero-title">
+                    <span class="line1">Semua Tentang</span>
+                    <span class="line2">Sepak Bola</span>
+                    <span class="line3">Ada di <span class="highlight">BOLANEZIA</span></span>
+                </h1>
+                <p class="hero-desc">Hasil pertandingan, highlight gol, berita transfer, dan semua yang kamu butuhkan sebagai pecinta sepak bola sejati.</p>
+                <div class="hero-buttons">
+                    <a href="jadwal.html" class="btn btn-primary"><i class="fas fa-play-circle"></i> Tonton Highlight</a>
+                    <a href="transfer.html" class="btn btn-outline"><i class="fas fa-exchange-alt"></i> Transfer Terbaru</a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <a href="#featured"><i class="fas fa-chevron-down"></i></a>
+        </div>
+    </section>
+
+    <section class="section featured-matches" id="featured">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">⚡ Hasil Pertandingan</div>
+                <h2 class="section-title">Skor Akhir <span class="highlight">Terbaru</span></h2>
+                <p class="section-desc">Hasil pertandingan terkini dari liga-liga top dunia</p>
+            </div>
+            <div class="matches-carousel" id="matchesCarousel">
+                <div class="carousel-track" id="carouselTrack"></div>
+                <div class="carousel-controls">
+                    <button class="carousel-btn prev" id="carouselPrev"><i class="fas fa-chevron-left"></i></button>
+                    <div class="carousel-dots" id="carouselDots"></div>
+                    <button class="carousel-btn next" id="carouselNext"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section latest-news" id="news">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">📰 Berita Terbaru</div>
+                <h2 class="section-title">Update <span class="highlight">Berita</span> Sepak Bola</h2>
+                <p class="section-desc">Berita terkini dari dunia sepak bola nasional dan internasional</p>
+            </div>
+            <div class="news-grid" id="newsGrid"></div>
+        </div>
+    </section>
+
+    <section class="section quick-links">
+        <div class="container">
+            <div class="quick-grid">
+                <a href="jadwal.html" class="quick-card">
+                    <div class="quick-icon"><i class="fas fa-futbol"></i></div>
+                    <h3>Hasil Pertandingan</h3>
+                    <p>Lihat skor akhir pertandingan dari berbagai liga dunia</p>
+                    <span class="quick-arrow"><i class="fas fa-arrow-right"></i></span>
+                </a>
+                <a href="jadwal.html#highlights" class="quick-card">
+                    <div class="quick-icon"><i class="fas fa-play-circle"></i></div>
+                    <h3>Video Highlight</h3>
+                    <p>Tonton cuplikan gol dan momen terbaik pertandingan</p>
+                    <span class="quick-arrow"><i class="fas fa-arrow-right"></i></span>
+                </a>
+                <a href="transfer.html" class="quick-card">
+                    <div class="quick-icon"><i class="fas fa-exchange-alt"></i></div>
+                    <h3>Bursa Transfer</h3>
+                    <p>Transfer pemain yang sudah terkonfirmasi resmi</p>
+                    <span class="quick-arrow"><i class="fas fa-arrow-right"></i></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer" id="mainFooter">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-about">
+                    <a href="index.html" class="footer-logo">
+                        <div class="logo-icon">⚽</div>
+                        <span>BOLANEZIA</span>
+                    </a>
+                    <p>BOLANEZIA adalah portal sepak bola terlengkap di Indonesia. Menyajikan hasil pertandingan, highlight gol, berita transfer, dan segala informasi sepak bola dari seluruh dunia.</p>
+                    <div class="footer-social">
+                        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Halaman</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html"><i class="fas fa-chevron-right"></i> Beranda</a></li>
+                        <li><a href="jadwal.html"><i class="fas fa-chevron-right"></i> Hasil Pertandingan</a></li>
+                        <li><a href="jadwal.html#highlights"><i class="fas fa-chevron-right"></i> Video Highlight</a></li>
+                        <li><a href="transfer.html"><i class="fas fa-chevron-right"></i> Bursa Transfer</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 BOLANEZIA. Seluruh hak cipta dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="scroll-top" id="scrollTop" aria-label="Kembali ke atas">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
